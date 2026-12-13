@@ -22,7 +22,7 @@ Bad rows loaded into a database make every downstream report unreliable. DataGua
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/dataguard.git
+git clone https://github.com/M-AMMAR-0/dataguard.git
 cd dataguard
 pip install -r requirements.txt
 python project.py
