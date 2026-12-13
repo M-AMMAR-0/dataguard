@@ -1,0 +1,4 @@
+orders.db
+rejects.csv
+__pycache__/
+.pytest_cache/
